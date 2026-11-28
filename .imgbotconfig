@@ -2,6 +2,7 @@
   "minKBReduced": 10,
   "compressWiki": true,
   "aggressiveCompression": false,
-  "x-trigger": "2a15fc8f-1f5f-4723-be45-ad90caf0e3b9",
-  "x-cleanup": 1795873097925
+  "x-trigger": "02ba3f42-2d37-4a42-8179-00ad3e873bf8",
+  "x-cleanup": 1795873097925,
+  "maxFilesPerPr": 50
 }
