@@ -3,6 +3,5 @@
   "compressWiki": true,
   "aggressiveCompression": false,
   "x-trigger": 1795879655540,
-  "x-cleanup": 1795876727793,
-  "maxFilesPerPr": 50
+  "x-cleanup": 1795880111758
 }
