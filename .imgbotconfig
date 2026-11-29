@@ -1,7 +1,8 @@
 {
-  "minKBReduced": 10,
+  "minKBReduced": 0,
   "compressWiki": true,
   "aggressiveCompression": false,
   "x-trigger": 1795879655540,
-  "x-cleanup": 1795880111758
+  "x-cleanup": 1795880111758,
+  "x-bytes-test": "27e3b4c2-8f4e-40cd-beba-399222467549"
 }
