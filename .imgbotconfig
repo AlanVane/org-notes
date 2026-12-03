@@ -1,7 +1,6 @@
 {
+  "x-trigger": 1796300528758,
   "ignoredFiles": [
-    "bench/**",
-    "tests/fixtures/**"
-  ],
-  "x-trigger": 1796300387974
+    "**"
+  ]
 }
